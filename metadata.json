@@ -1,0 +1,6 @@
+{
+  "name": "HomeShop",
+  "description": "Curated everyday commerce storefront and smart-link supplier listing workspace with context-aware sizing and AI product sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
